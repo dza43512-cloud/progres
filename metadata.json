@@ -1,0 +1,5 @@
+{
+  "name": "Progressio",
+  "description": "Application de suivi de progression scolaire avec hiérarchie Matière -> Leçons -> Tâches.",
+  "requestFramePermissions": []
+}
